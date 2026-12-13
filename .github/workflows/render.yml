@@ -40,10 +40,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
 
-      - name: ffmpeg 7.1 (static build)
+      - name: ffmpeg 7+ (static release build)
         run: |
-          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n7.1-latest-linux64-gpl-7.1.tar.xz | tar -xJ -C "$RUNNER_TEMP"
-          echo "$(ls -d "$RUNNER_TEMP"/ffmpeg-*/bin)" >> "$GITHUB_PATH"
+          curl -fsSL https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar -xJ -C "$RUNNER_TEMP"
+          D=$(ls -d "$RUNNER_TEMP"/ffmpeg-*-static); echo "$D" >> "$GITHUB_PATH"; "$D/ffmpeg" -version | head -1
 
       - name: Library tools (Node, headless Chrome, Python)
         working-directory: lemo-opuscar
