@@ -1,9 +1,11 @@
 # Render one part of Kamra Number 13 on GitHub's servers, so the laptop can be off.
-# Start it: gh workflow run render.yml -f part=1    (or the Actions tab → Render → Run workflow)
+# Starts by itself on every push (it renders the part written in the file RENDER), or by hand: Actions tab → Render → Run workflow.
 # Every check in build.sh must pass, or the run fails and no film is made.
 # The finished MP4, subtitles, poster and a contact sheet are kept as the run's download for 14 days.
 name: Render
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       part:
@@ -12,17 +14,19 @@ on:
         default: '1'
         type: choice
         options: ['1', '2', '3']
-concurrency: { group: render-${{ inputs.part }}, cancel-in-progress: true }
+concurrency: { group: render, cancel-in-progress: true }
 jobs:
   render:
     runs-on: ubuntu-24.04
     timeout-minutes: 240
     env:
       LIB: ${{ github.workspace }}/lemo-opuscar
-      PART: ${{ inputs.part }}
     steps:
       - uses: actions/checkout@v4
         with: { path: film }
+
+      - name: Which part
+        run: echo "PART=${{ inputs.part || '' }}" | sed "s/=$/=$(cat film/RENDER 2>/dev/null || echo 1)/" >> "$GITHUB_ENV"
 
       - name: Lemo-Opuscar library (pinned to the version the film was made with)
         uses: actions/checkout@v4
@@ -53,7 +57,7 @@ jobs:
         uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: whisper-small }
 
-      - name: Build part ${{ inputs.part }} (all checks)
+      - name: Build (all checks)
         working-directory: film
         run: |
           set -o pipefail
@@ -75,12 +79,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: kamra-13-part${{ inputs.part }}
+          name: kamra-13-part${{ env.PART }}
           retention-days: 14
           compression-level: 0
           path: |
-            film/kamra-13_part${{ inputs.part }}.mp4
-            film/subtitles_hi-latn_part${{ inputs.part }}.srt
+            film/kamra-13_part${{ env.PART }}.mp4
+            film/subtitles_hi-latn_part${{ env.PART }}.srt
             film/poster.jpg
             film/out/strip.jpg
             film/out/loudness.txt
@@ -89,6 +93,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: build-log-part${{ inputs.part }}
+          name: build-log-part${{ env.PART }}
           retention-days: 14
-          path: film/out/build_part${{ inputs.part }}.log
+          path: film/out/build_part${{ env.PART }}.log
