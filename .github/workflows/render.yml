@@ -1,0 +1,94 @@
+# Render one part of Kamra Number 13 on GitHub's servers, so the laptop can be off.
+# Start it: gh workflow run render.yml -f part=1    (or the Actions tab → Render → Run workflow)
+# Every check in build.sh must pass, or the run fails and no film is made.
+# The finished MP4, subtitles, poster and a contact sheet are kept as the run's download for 14 days.
+name: Render
+on:
+  workflow_dispatch:
+    inputs:
+      part:
+        description: Part to render (1, 2 or 3)
+        required: true
+        default: '1'
+        type: choice
+        options: ['1', '2', '3']
+concurrency: { group: render-${{ inputs.part }}, cancel-in-progress: true }
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      LIB: ${{ github.workspace }}/lemo-opuscar
+      PART: ${{ inputs.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: film }
+
+      - name: Lemo-Opuscar library (pinned to the version the film was made with)
+        uses: actions/checkout@v4
+        with:
+          repository: lemomo-ai/lemo-opuscar
+          ref: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+          path: lemo-opuscar
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+
+      - name: ffmpeg 7.1 (static build)
+        run: |
+          curl -sL https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n7.1-latest-linux64-gpl-7.1.tar.xz | tar -xJ -C "$RUNNER_TEMP"
+          echo "$(ls -d "$RUNNER_TEMP"/ffmpeg-*/bin)" >> "$GITHUB_PATH"
+
+      - name: Library tools (Node, headless Chrome, Python)
+        working-directory: lemo-opuscar
+        run: |
+          npm install --no-audit --no-fund --loglevel=error
+          node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+          python -m venv .venv
+          .venv/bin/pip install -q -r requirements.txt faster-whisper "av<19"
+
+      - name: Speech-check model cache
+        uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-small }
+
+      - name: Build part ${{ inputs.part }} (all checks)
+        working-directory: film
+        run: |
+          set -o pipefail
+          mkdir -p out
+          WORKERS=$(nproc) sh build.sh 2>&1 | tee "out/build_part$PART.log"
+
+      - name: Final checks (loudness, black frames, contact sheet, poster)
+        working-directory: film
+        run: |
+          F="kamra-13_part$PART.mp4"
+          ffmpeg -hide_banner -i "$F" -af ebur128=peak=true -f null - 2>&1 | grep -A12 "Summary:" | tee out/loudness.txt
+          ffmpeg -hide_banner -i "$F" -vf blackdetect=d=0.5:pix_th=0.06 -an -f null - 2>&1 | grep blackdetect | tee out/black.txt || true
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
+          mkdir -p out/strip
+          for i in $(seq 1 16); do ffmpeg -v error -ss "$(echo "$D*($i-0.5)/16" | bc -l)" -i "$F" -frames:v 1 -vf scale=480:-1 "out/strip/$(printf %02d $i).jpg"; done
+          "$LIB/.venv/bin/python" "$LIB/core/render/sheet.py" out/strip.jpg out/strip/*.jpg --cols 4 --w 480
+          ffmpeg -v error -ss 31 -i "$F" -frames:v 1 -q:v 2 poster.jpg
+
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: kamra-13-part${{ inputs.part }}
+          retention-days: 14
+          compression-level: 0
+          path: |
+            film/kamra-13_part${{ inputs.part }}.mp4
+            film/subtitles_hi-latn_part${{ inputs.part }}.srt
+            film/poster.jpg
+            film/out/strip.jpg
+            film/out/loudness.txt
+            film/out/black.txt
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-log-part${{ inputs.part }}
+          retention-days: 14
+          path: film/out/build_part${{ inputs.part }}.log

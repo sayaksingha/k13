@@ -1,0 +1,731 @@
+[
+ {
+  "id": "s0_01",
+  "who": "RAHUL_PHONE",
+  "label": "AAWAAZ",
+  "text": "Sahab... hum chaar log aaye the. Ab kamre mein paanch hain.",
+  "say": "साहब... हम चार लोग आए थे। अब कमरे में पाँच हैं।"
+ },
+ {
+  "id": "s0_02",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Is kahani mein ek hotel hai... jo 28 saal pehle jal kar raakh ho chuka hai.",
+  "say": "इस कहानी में एक होटल है... जो अट्ठाईस साल पहले जलकर राख हो चुका है।"
+ },
+ {
+  "id": "s0_03",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Ek kamra hai: number terah.",
+  "say": "एक कमरा है... नंबर तेरह।"
+ },
+ {
+  "id": "s0_04",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Aur ek purana register... jisme aaj bhi ek line khaali hai.",
+  "say": "और एक पुराना रजिस्टर... जिसमें आज भी एक लाइन ख़ाली है।"
+ },
+ {
+  "id": "s0_05",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Kahani khatam hone tak aap jaan jaayenge... woh line kiske liye hai.",
+  "say": "कहानी ख़त्म होने तक आप जान जाएँगे... वो लाइन किसके लिए है।"
+ },
+ {
+  "id": "s1_01",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Hmm... pakoda...",
+  "say": "हम्म... पकौड़ा..."
+ },
+ {
+  "id": "s1_02",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Police station. Bolo.",
+  "say": "पुलिस स्टेशन। बोलो।"
+ },
+ {
+  "id": "s1_03",
+  "who": "RAHUL_PHONE",
+  "label": "AAWAAZ",
+  "text": "Sahab, jaldi aaiye! Hamare hotel mein koi hai!",
+  "say": "साहब, जल्दी आइए! हमारे होटल में कोई है!"
+ },
+ {
+  "id": "s1_04",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Kaunsa hotel?",
+  "say": "कौन सा होटल?"
+ },
+ {
+  "id": "s1_05",
+  "who": "RAHUL_PHONE",
+  "label": "AAWAAZ",
+  "text": "Meghmallar Hotel. Kamra number terah.",
+  "say": "मेघमल्लार होटल। कमरा नंबर तेरह।"
+ },
+ {
+  "id": "s1_06",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Bhai, mazaak ka time raat ke do baje nahi hota.",
+  "say": "भाई, मज़ाक का टाइम रात के दो बजे नहीं होता।"
+ },
+ {
+  "id": "s1_07",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Meghmallar Hotel 28 saal pehle jal chuka hai.",
+  "say": "मेघमल्लार होटल अट्ठाईस साल पहले जल चुका है।"
+ },
+ {
+  "id": "s1_08",
+  "who": "RAHUL_PHONE",
+  "label": "AAWAAZ",
+  "text": "Humein bhi yahi laga tha, sahab... Hum chaar log aaye the. Ab kamre mein paanch hain.",
+  "say": "हमें भी यही लगा था, साहब... हम चार लोग आए थे। अब कमरे में पाँच हैं।"
+ },
+ {
+  "id": "s1_09",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Paanchwa kaun hai?",
+  "say": "पाँचवाँ कौन है?"
+ },
+ {
+  "id": "s1_10",
+  "who": "RAHUL_PHONE",
+  "label": "AAWAAZ",
+  "text": "Hamara dost Ayon... jo isi kamre mein 28 saal pehle jal kar mara tha.",
+  "say": "हमारा दोस्त अयॉन... जो इसी कमरे में अट्ठाईस साल पहले जलकर मरा था।"
+ },
+ {
+  "id": "s1_11",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Call aaya tha... Meghmallar Hotel ki reception ki landline se.",
+  "say": "कॉल आया था... मेघमल्लार होटल की रिसेप्शन की लैंडलाइन से।"
+ },
+ {
+  "id": "s1_12",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Woh line 1998 mein aag mein jal chuki thi.",
+  "say": "वो लाइन उन्नीस सौ अट्ठानवे में आग में जल चुकी थी।"
+ },
+ {
+  "id": "s1_13",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Lekin yeh kahani us raat shuru nahi hui thi.",
+  "say": "लेकिन ये कहानी उस रात शुरू नहीं हुई थी।"
+ },
+ {
+  "id": "s1_14",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Yeh shuru hui thi... teen din pehle. Ek message se.",
+  "say": "ये शुरू हुई थी... तीन दिन पहले। एक मैसेज से।"
+ },
+ {
+  "id": "s2_01",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "28 saal baad chaaron saath mein trip pe! Bhai, yeh toh web series banni chahiye.",
+  "say": "अट्ठाईस साल बाद चारों साथ में ट्रिप पे! भाई, ये तो वेब सीरीज़ बननी चाहिए।"
+ },
+ {
+  "id": "s2_02",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Series baad mein. Pehle batao, dinner kahan hai?",
+  "say": "सीरीज़ बाद में। पहले बताओ, डिनर कहाँ है?"
+ },
+ {
+  "id": "s2_03",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Mera blood sugar abhi se horror movie dekh raha hai.",
+  "say": "मेरा ब्लड शुगर अभी से हॉरर मूवी देख रहा है।"
+ },
+ {
+  "id": "s2_04",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Waise yeh trip plan kisne kiya? Booking kisne ki?",
+  "say": "वैसे ये ट्रिप प्लान किसने किया? बुकिंग किसने की?"
+ },
+ {
+  "id": "s2_05",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Mujhe mat dekho. Mujhe toh Arnab ne bola.",
+  "say": "मुझे मत देखो। मुझे तो अर्णब ने बोला।"
+ },
+ {
+  "id": "s2_06",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Maine? Mujhe toh message aaya tha... tum logon ke group se.",
+  "say": "मैंने? मुझे तो मैसेज आया था... तुम लोगों के ग्रुप से।"
+ },
+ {
+  "id": "s2_07",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Meghmallar...? Yeh naam kahin suna hai.",
+  "say": "मेघमल्लार...? ये नाम कहीं सुना है।"
+ },
+ {
+  "id": "s2_08",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Kya hua? Sab chup kyun ho gaye? Kisi ne mere chips kha liye kya?",
+  "say": "क्या हुआ? सब चुप क्यों हो गए? किसी ने मेरे चिप्स खा लिए क्या?"
+ },
+ {
+  "id": "s2_09",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Wah. Free horror theme. Gaon waalon ki marketing achhi hai.",
+  "say": "वाह। फ़्री हॉरर थीम। गाँव वालों की मार्केटिंग अच्छी है।"
+ },
+ {
+  "id": "s2_10",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Network gaya. GPS bhi gaya.",
+  "say": "नेटवर्क गया। जीपीएस भी गया।"
+ },
+ {
+  "id": "s2_11",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Aur dinner bhi gaya. Main yahin mar jaunga, mere chips ke saath.",
+  "say": "और डिनर भी गया। मैं यहीं मर जाऊँगा, मेरे चिप्स के साथ।"
+ },
+ {
+  "id": "s2_12",
+  "who": "GPS",
+  "label": "GPS",
+  "text": "You have arrived.",
+  "say": "You have arrived.",
+  "lang": "en"
+ },
+ {
+  "id": "s2_13",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Arnab... yeh wahi hotel hai.",
+  "say": "अर्णब... ये वही होटल है।"
+ },
+ {
+  "id": "s3_01",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Namaste. Humari booking hai. Kamra terah.",
+  "say": "नमस्ते। हमारी बुकिंग है। कमरा तेरह।"
+ },
+ {
+  "id": "s3_02",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Jaanta hoon. Aapka intezaar ho raha tha.",
+  "say": "जानता हूँ। आपका इंतज़ार हो रहा था।"
+ },
+ {
+  "id": "s3_03",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "\"Intezaar ho raha tha\" bolne waale log kabhi achhe nahi hote.",
+  "say": "इंतज़ार हो रहा था... बोलने वाले लोग कभी अच्छे नहीं होते।"
+ },
+ {
+  "id": "s3_04",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Uncle... aap toh bilkul waise hi hain. 28 saal pehle jaise.",
+  "say": "अंकल... आप तो बिल्कुल वैसे ही हैं। अट्ठाईस साल पहले जैसे।"
+ },
+ {
+  "id": "s3_05",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Pahadon mein waqt dheere chalta hai, sahab.",
+  "say": "पहाड़ों में वक़्त धीरे चलता है, साहब।"
+ },
+ {
+  "id": "s3_06",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Uncle, hum chaar hain. Math kamzor hai kya?",
+  "say": "अंकल, हम चार हैं। मैथ कमज़ोर है क्या?"
+ },
+ {
+  "id": "s3_07",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Paanchwi chaabi us mehmaan ki hai... jo kabhi gaya hi nahi.",
+  "say": "पाँचवीं चाबी उस मेहमान की है... जो कभी गया ही नहीं।"
+ },
+ {
+  "id": "s3_08",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Room service mein khana milega? Kyunki agar marna hi hai toh pet bhar ke marunga.",
+  "say": "रूम सर्विस में खाना मिलेगा? क्योंकि अगर मरना ही है तो पेट भर के मरूँगा।"
+ },
+ {
+  "id": "s3_09",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Ek niyam yaad rakhiyega. Raat ko koi darwaza khatkhataye, toh kholiyega mat.",
+  "say": "एक नियम याद रखिएगा। रात को कोई दरवाज़ा खटखटाए, तो खोलिएगा मत।"
+ },
+ {
+  "id": "s3_10",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Chahe woh aapka naam le... tab bhi nahi.",
+  "say": "चाहे वो आपका नाम ले... तब भी नहीं।"
+ },
+ {
+  "id": "s4_01",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Paanchwi kursi mere liye. VIP hoon main.",
+  "say": "पाँचवीं कुर्सी मेरे लिए। वीआईपी हूँ मैं।"
+ },
+ {
+  "id": "s4_02",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "...Theek hai, VIP nahi hoon.",
+  "say": "ठीक है... वी आई पी नहीं हूँ।"
+ },
+ {
+  "id": "s4_03",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Koi prank kar raha hai.",
+  "say": "कोई प्रैंक कर रहा है।"
+ },
+ {
+  "id": "s4_04",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Yeh... yeh shishe ke andar ki taraf se likha hai.",
+  "say": "ये... ये शीशे के अंदर की तरफ़ से लिखा है।"
+ },
+ {
+  "id": "s4_05",
+  "who": "AYON_DOOR",
+  "label": "AAWAAZ",
+  "text": "Darwaza kholo... bahut thand lag rahi hai.",
+  "say": "दरवाज़ा खोलो... बहुत ठंड लग रही है।"
+ },
+ {
+  "id": "s4_06",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Hum... hum ghar par nahi hain!",
+  "say": "हम... हम घर पर नहीं हैं!"
+ },
+ {
+  "id": "s4_07",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Hum hotel mein hain, bewakoof.",
+  "say": "हम होटल में हैं, बेवकूफ़।"
+ },
+ {
+  "id": "s4_08",
+  "who": "AYON_DOOR",
+  "label": "AAWAAZ",
+  "text": "Billu... tu mujhe pehchanta nahi?",
+  "say": "बिल्लू... तू मुझे पहचानता नहीं?"
+ },
+ {
+  "id": "s4_09",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Ruk! Niyam yaad hai?",
+  "say": "रुक! नियम याद है?"
+ },
+ {
+  "id": "s5_01",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Kitne buddhe ho gaye tum log. Rahul, tere baal kahan gaye?",
+  "say": "कितने बुड्ढे हो गए तुम लोग। राहुल, तेरे बाल कहाँ गए?"
+ },
+ {
+  "id": "s5_02",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Ayon...? Tu... tu toh...",
+  "say": "अयॉन...? तू? तू तो..."
+ },
+ {
+  "id": "s5_03",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Mar gaya? Haan. 28 saal ho gaye.",
+  "say": "मर गया? हाँ। अट्ठाईस साल हो गए।"
+ },
+ {
+  "id": "s5_04",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Is kamre mein WiFi bhi nahi hai, bore ho gaya main.",
+  "say": "इस कमरे में वाईफ़ाई भी नहीं है, बोर हो गया मैं।"
+ },
+ {
+  "id": "s5_05",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Tum logon ne vaada kiya tha. \"Kabhi akela nahi chhodenge.\" Yaad hai?",
+  "say": "तुम लोगों ने वादा किया था। कभी अकेला नहीं छोड़ेंगे। याद है?"
+ },
+ {
+  "id": "s5_06",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Phir us raat... mujhe akela kyun chhoda?",
+  "say": "फिर उस रात... मुझे अकेला क्यों छोड़ा?"
+ },
+ {
+  "id": "s5_07",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Tumhe yaad nahi? Chalo... main yaad dilaata hoon.",
+  "say": "तुम्हें याद नहीं? चलो... मैं याद दिलाता हूँ।"
+ },
+ {
+  "id": "s6_01",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Main kitna patla tha yaar.",
+  "say": "मैं कितना पतला था यार।"
+ },
+ {
+  "id": "s6_02",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Aur kitna bewakoof.",
+  "say": "और कितना बेवकूफ़।"
+ },
+ {
+  "id": "s6_03",
+  "who": "VIKRAM98",
+  "label": "VIKRAM",
+  "text": "Ek minute, Ayon! Darr gaya toh treat tere naam!",
+  "say": "एक मिनट, अयॉन! डर गया तो ट्रीट तेरे नाम!"
+ },
+ {
+  "id": "s6_04",
+  "who": "AYON98",
+  "label": "AYON",
+  "text": "Billu! Darwaza khol! Darwaza khol!",
+  "say": "बिल्लू! दरवाज़ा खोल! दरवाज़ा खोल!"
+ },
+ {
+  "id": "s6_05",
+  "who": "SAURABH98",
+  "label": "SAURABH",
+  "text": "Bhaago! Police aayegi toh sab khatam!",
+  "say": "भागो! पुलिस आएगी तो सब ख़त्म!"
+ },
+ {
+  "id": "s6_06",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Maine koshish ki thi, Ayon. Woh darwaza khula hi nahi...",
+  "say": "मैंने कोशिश की थी, अयॉन। वो दरवाज़ा खुला ही नहीं..."
+ },
+ {
+  "id": "s6_07",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "...jaise kisi ne bahar se kundi laga di ho.",
+  "say": "जैसे किसी ने बाहर से कुंडी लगा दी हो।"
+ },
+ {
+  "id": "s6_08",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Bahar se? Storeroom ki kundi... toh andar se lagti thi.",
+  "say": "बाहर से? स्टोररूम की कुंडी... तो अंदर से लगती थी।"
+ },
+ {
+  "id": "s7_01",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Aag lagne se saat din pehle... insurance double kiya gaya tha.",
+  "say": "आग लगने से सात दिन पहले... इंश्योरेंस डबल किया गया था।"
+ },
+ {
+  "id": "s7_02",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Matlab?",
+  "say": "मतलब?"
+ },
+ {
+  "id": "s7_03",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Matlab aag hamari mombatti se nahi lagi thi. Kisi ne... lagwayi thi.",
+  "say": "मतलब आग हमारी मोमबत्ती से नहीं लगी थी। किसी ने... लगवाई थी।"
+ },
+ {
+  "id": "s7_04",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Aap log bahut sawaal poochte hain.",
+  "say": "आप लोग बहुत सवाल पूछते हैं।"
+ },
+ {
+  "id": "s7_05",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Us raat storeroom khaali hona chahiye tha. Hotel jalna tha, paisa milna tha.",
+  "say": "उस रात स्टोररूम ख़ाली होना चाहिए था। होटल जलना था, पैसा मिलना था।"
+ },
+ {
+  "id": "s7_06",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Lekin ek ladka andar reh gaya. Toh maine socha... kundi laga do. Koi gawah nahi.",
+  "say": "लेकिन एक लड़का अंदर रह गया। तो मैंने सोचा... कुंडी लगा दो। कोई गवाह नहीं।"
+ },
+ {
+  "id": "s7_07",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Aur tum...?",
+  "say": "और तुम...?"
+ },
+ {
+  "id": "s7_08",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Main bhi us aag se nikal nahi paya. Lekin yeh hotel mera hai.",
+  "say": "मैं भी उस आग से निकल नहीं पाया। लेकिन ये होटल मेरा है।"
+ },
+ {
+  "id": "s7_09",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Aur yahan... koi check out nahi karta.",
+  "say": "और यहाँ... कोई चेक आउट नहीं करता।"
+ },
+ {
+  "id": "s7_10",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Woh message maine bheja tha, sahab. Ayon ne nahi.",
+  "say": "वो मैसेज मैंने भेजा था, साहब। अयॉन ने नहीं।"
+ },
+ {
+  "id": "s7_11",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Ayon toh 28 saal se sirf ek kaam kar raha hai... tum logon ko yahan aane se rokna.",
+  "say": "अयॉन तो अट्ठाईस साल से सिर्फ़ एक काम कर रहा है... तुम लोगों को यहाँ आने से रोकना।"
+ },
+ {
+  "id": "s7_12",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Aaj raat aakhri raat hai. Subah tak sach nahi bola... toh register mein chaar naye naam.",
+  "say": "आज रात आख़िरी रात है। सुबह तक सच नहीं बोला... तो रजिस्टर में चार नए नाम।"
+ },
+ {
+  "id": "s8_01",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Mujhe tumse kuch nahi chahiye. Na badla, na sorry ka card.",
+  "say": "मुझे तुमसे कुछ नहीं चाहिए। न बदला, न सॉरी का कार्ड।"
+ },
+ {
+  "id": "s8_02",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Bas ek baar... sach bol do. Yeh hotel jhooth pe khada hai.",
+  "say": "बस एक बार... सच बोल दो। ये होटल झूठ पे खड़ा है।"
+ },
+ {
+  "id": "s8_03",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Sach bologe, toh yeh gir jayega.",
+  "say": "सच बोलोगे, तो ये गिर जाएगा।"
+ },
+ {
+  "id": "s8_04",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Hum tujhe chhod ke bhaage, Ayon. Darr gaye the.",
+  "say": "हम तुझे छोड़ के भागे, अयॉन। डर गए थे।"
+ },
+ {
+  "id": "s8_05",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Phir police ko jhooth bola ki tu akela tha.",
+  "say": "फिर पुलिस को झूठ बोला कि तू अकेला था।"
+ },
+ {
+  "id": "s8_06",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "28 saal tera naam tak nahi liya. Kyunki tera naam lete hi... yeh raat yaad aati thi.",
+  "say": "अट्ठाईस साल तेरा नाम तक नहीं लिया। क्योंकि तेरा नाम लेते ही... ये रात याद आती थी।"
+ },
+ {
+  "id": "s8_07",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Tere ghar waalon se bhi jhooth bola.",
+  "say": "तेरे घर वालों से भी झूठ बोला।"
+ },
+ {
+  "id": "s8_08",
+  "who": "VIKRAM",
+  "label": "VIKRAM",
+  "text": "Woh \"ek minute\" waala dare... mera tha. Sorry yaar.",
+  "say": "वो एक मिनट वाला डेयर... मेरा था। सॉरी यार।"
+ },
+ {
+  "id": "s8_09",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Aur maine... maine tera tiffin bhi kabhi wapas nahi kiya.",
+  "say": "और मैंने... मैंने तेरा टिफ़िन भी कभी वापस नहीं किया।"
+ },
+ {
+  "id": "s8_10",
+  "who": "RAHUL",
+  "label": "RAHUL",
+  "text": "Kya? Sach bolne ka round hai na!",
+  "say": "क्या? सच बोलने का राउंड है ना!"
+ },
+ {
+  "id": "s8_11",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Ab jao. Aur is baar... kisi ko akela mat chhodna.",
+  "say": "अब जाओ। और इस बार... किसी को अकेला मत छोड़ना।"
+ },
+ {
+  "id": "s8_12",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Tu bhi chal.",
+  "say": "तू भी चल।"
+ },
+ {
+  "id": "s8_13",
+  "who": "AYON",
+  "label": "AYON",
+  "text": "Mera check-out toh ab hua hai, Billu.",
+  "say": "मेरा चेक आउट तो अब हुआ है, बिल्लू।"
+ },
+ {
+  "id": "s9_01",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Raat bhar kahan the tum log?",
+  "say": "रात भर कहाँ थे तुम लोग?"
+ },
+ {
+  "id": "s9_02",
+  "who": "ARNAB",
+  "label": "ARNAB",
+  "text": "Kamra number terah mein.",
+  "say": "कमरा नंबर तेरह में।"
+ },
+ {
+  "id": "s9_03",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "17 October 1998. Raat 2 bajkar 13 minute. Is thane mein ek call aaya tha.",
+  "say": "सत्रह अक्टूबर, उन्नीस सौ अट्ठानवे। रात दो बजकर तेरह मिनट। इस थाने में एक कॉल आया था।"
+ },
+ {
+  "id": "s9_04",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Ek ladka aag mein phansa tha, madad maang raha tha. Naam... Ayon Sen.",
+  "say": "एक लड़का आग में फँसा था, मदद माँग रहा था। नाम... अयॉन सेन।"
+ },
+ {
+  "id": "s9_05",
+  "who": "SAURABH",
+  "label": "SAURABH",
+  "text": "Toh police aayi kyun nahi?",
+  "say": "तो पुलिस आई क्यों नहीं?"
+ },
+ {
+  "id": "s9_06",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Us raat duty par... main tha.",
+  "say": "उस रात ड्यूटी पर... मैं था।"
+ },
+ {
+  "id": "s9_07",
+  "who": "DEVENDRA",
+  "label": "DEVENDRA",
+  "text": "Maine socha koi college ka ladka mazaak kar raha hai. Main... gaya hi nahi.",
+  "say": "मैंने सोचा कोई कॉलेज का लड़का मज़ाक कर रहा है। मैं... गया ही नहीं।"
+ },
+ {
+  "id": "s10_01",
+  "who": "AYON_WRONG",
+  "label": "AAWAAZ",
+  "text": "Darwaza kholo, Saurabh... bahut thand lag rahi hai.",
+  "say": "दरवाज़ा खोलो, सौरभ... बहुत ठंड लग रही है।"
+ },
+ {
+  "id": "s10_02",
+  "who": "HARINATH",
+  "label": "HARINATH",
+  "text": "Sahab... aapka kamra taiyaar hai.",
+  "say": "साहब... आपका कमरा तैयार है।"
+ },
+ {
+  "id": "s10_03",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Kehte hain, pahadon ke us sunsaan raaste par aaj bhi kabhi-kabhi ek hotel dikhta hai.",
+  "say": "कहते हैं, पहाड़ों के उस सुनसान रास्ते पर आज भी कभी-कभी एक होटल दिखता है।"
+ },
+ {
+  "id": "s10_04",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Kamre milte hain. Khaana bhi milta hai.",
+  "say": "कमरे मिलते हैं। खाना भी मिलता है।"
+ },
+ {
+  "id": "s10_05",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Bas ek niyam hai: raat ko koi aapka naam lekar darwaza khatkhataye... toh kholna mat.",
+  "say": "बस एक नियम है। रात को कोई आपका नाम लेकर दरवाज़ा खटखटाए... तो खोलना मत।"
+ },
+ {
+  "id": "s10_06",
+  "who": "NARRATOR",
+  "label": "NARRATOR",
+  "text": "Kyunki us register mein... ek line abhi bhi khaali hai.",
+  "say": "क्योंकि उस रजिस्टर में... एक लाइन अभी भी ख़ाली है।"
+ }
+]

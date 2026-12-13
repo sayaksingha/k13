@@ -1,0 +1,13 @@
+KAMRA NUMBER 13 · Hissa 1 (cold open + scenes 1–3)
+Hindi horror-comedy cartoon, Sci-Fi Sitcom Toon style
+
+Story: adapted from the user's script "13 नंबर कमरा", rewritten as a horror-comedy (SCRIPT.md)
+Picture: drawn entirely in code (canvas 2D, boiling outlines), sets.js / cast.js / main.js
+Voices: Kokoro TTS (Apache-2.0) voices hm_omega, hm_psi, af_bella;
+        Microsoft Edge neural voices hi-IN-MadhurNeural (via edge-tts), each processed per character in voice.py
+Score and sound effects: original, synthesized in numpy (music/score.py, mix.py);
+        instrument code adapted from the Lemo-Opuscar Sci-Fi Sitcom Toon demo
+Fonts: Baloo 2, Titan One, VT323, Caveat (Google Fonts, SIL Open Font License 1.1)
+Tools: Lemo-Opuscar library (render, mux, subtitle and check tools), ffmpeg, faster-whisper (speech check)
+
+All characters, places and the hotel are fictional.
